@@ -1,6 +1,6 @@
 import {initDatabase} from './database';
 
-type Envelope = {
+export type Envelope = {
     id: number;
     name: string;
     is_archived: number
